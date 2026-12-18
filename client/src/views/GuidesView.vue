@@ -3,7 +3,6 @@ import { ref, computed, onMounted } from 'vue'
 import { get } from '../api.js'
 import GuideCard from '../components/GuideCard.vue'
 
-const unused = 1
 
 const guides = ref([])
 const query = ref('')
